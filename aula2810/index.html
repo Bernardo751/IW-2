@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição - Torneio de E-Sports</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro - Copa Gamer</h1>
+        <form id="formTorneio">
+            <fieldset>
+                <legend>Informações do Jogador</legend>
+                
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+
+                <label for="nickname">Nickname:</label>
+                <input type="text" id="nickname" name="nickname" required placeholder="Seu nick no jogo">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required placeholder="seu@email.com">
+
+                <label for="jogo">Modalidade:</label>
+                <select id="jogo" name="jogo" required>
+                    <option value="">Selecione...</option>
+                    <option value="valorant">Free Fire</option>
+                    <option value="lol">League of Legends</option>
+                    <option value="cs2">Counter-Strike 2</option>
+                </select>
+
+                <label for="jogo">Patente:</label>
+                <select id="jogo" name="jogo" required>
+                    <option value="">Selecione...</option>
+                    <option value="cs2">Mestre</option>
+                    <option value="valorant">Diamante</option>
+                    <option value="cs2">Platina</option>
+                    <option value="lol">Ouro</option>
+                    <option value="cs2">Bronze</option>
+                </select>
+
+
+                <p class="label-grupo">Plataforma:</p>
+                <div class="opcoes-inline">
+                    <label><input type="radio" name="plataforma" value="PC" checked> PC</label>
+                    <label><input type="radio" name="plataforma" value="Console"> Console</label>
+                    <label><input type="radio" name="plataforma" value="Console"> Mobile</label>
+                </div>
+            </fieldset>
+
+            <button type="submit">Enviar Inscrição</button>
+        </form>
+
+        <div id="resultado" class="oculto">
+            <h2>Objeto Gerado:</h2>
+            <pre id="saidaObjeto"></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
